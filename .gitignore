@@ -1,0 +1,89 @@
+# ==========================
+# Python Cache
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+data/
+data/**/*.png
+# ==========================
+# Virtual Environments
+# ==========================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+.env.*
+!.env.example
+
+# ==========================
+# IDE / Editor Files
+# ==========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================
+# Datasets
+# ==========================
+
+
+# ==========================
+# Model Checkpoints & Weights
+# ==========================
+checkpoints/
+models/
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.h5
+*.ckpt
+
+# ==========================
+# Training Outputs
+# ==========================
+outputs/
+
+logs/
+runs/
+*.log
+
+# ==========================
+# Experiment Tracking
+# ==========================
+wandb/
+mlruns/
+tensorboard/
+
+# ==========================
+# Jupyter Notebook
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# Testing & Coverage
+# ==========================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ==========================
+# OS Generated Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.bak
+*.temp
